@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/692068.png" group-title="CINEMA",SKY ATLANTIC HD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692068&extension=ts&play_token=dG3NBFvFur
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sky_Cinema_Uno_-_Logo_2020.svg/960px-Sky_Cinema_Uno_-_Logo_2020.svg.png" group-title="CINEMA",SKY CINEMA UNO HD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692076&extension=ts&play_token=NTNOWotEBF
 #EXTINF:-1 tvg-logo="https://www.kindpng.com/picc/m/543-5435810_sky-action-logo-png-transparent-png.png" group-title="CINEMA",SKY CINEMA ACTION HD
