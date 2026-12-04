@@ -3,16 +3,24 @@
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692068&extension=ts&play_token=dG3NBFvFur
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sky_Cinema_Uno_-_Logo_2020.svg/960px-Sky_Cinema_Uno_-_Logo_2020.svg.png" group-title="CINEMA",SKY CINEMA UNO HD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692076&extension=ts&play_token=NTNOWotEBF
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sky_Uno_2011.svg/960px-Sky_Uno_2011.svg.png" group-title="CINEMA",SKY UNO
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1759625738
 #EXTINF:-1 tvg-logo="https://www.kindpng.com/picc/m/543-5435810_sky-action-logo-png-transparent-png.png" group-title="CINEMA",SKY CINEMA ACTION HD
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19098/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://www.kindpng.com/picc/m/543-5435810_sky-action-logo-png-transparent-png.png" group-title="CINEMA",SKY CINEMA ACTION HD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692104&extension=ts&play_token=TgzEY8SH34
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Sky_Cinema_Family_HD_-_Logo_2020.svg/1280px-Sky_Cinema_Family_HD_-_Logo_2020.svg.png" group-title="CINEMA",SKY CINEMA FAMILY HD
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=415795144
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Sky_Cinema_Family_HD_-_Logo_2020.svg/1280px-Sky_Cinema_Family_HD_-_Logo_2020.svg.png" group-title="CINEMA",SKY CINEMA FAMILY HD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692087&extension=ts&play_token=B0RyGGVuom
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sky_Comedy_2026.svg/960px-Sky_Comedy_2026.svg.png" group-title="CINEMA",SKY CINEMA COMEDY HD
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3131104474
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sky_Comedy_2026.svg/960px-Sky_Comedy_2026.svg.png" group-title="CINEMA",SKY CINEMA COMEDY HD
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19097/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sky_Comedy_2026.svg/960px-Sky_Comedy_2026.svg.png" group-title="CINEMA",SKY CINEMA COMEDY HD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=692098&extension=ts&play_token=5Ici6Tcb4c
+#EXTINF:-1 tvg-id="SkySerie.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sky_Serie.svg/960px-Sky_Serie.svg.png" group-title="CINEMA",SKY SERIE
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=500203271
 #EXTINF:-1 tvg-id="SkySerie.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sky_Serie.svg/960px-Sky_Serie.svg.png" group-title="CINEMA",SKY SERIE
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19096/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://guidatv24.it/uploads/logos/sky-cinema-suspense-1780989289081.png" group-title="CINEMA",SKY CINEMA SUSPENSE 
@@ -76,9 +84,15 @@ http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31958/index.m3u8?wm
 #EXTINF:-1 tvg-name="DAZN 6 PT" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png" group-title="UEFA", Dazn 6 POR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2536/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A" , SPORT TV 1 POR
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3428940222
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A" , SPORT TV 1 POR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2525/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 vg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A" , SPORT TV 2 POR
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2344682350
+#EXTINF:-1 vg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A" , SPORT TV 2 POR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2526/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
+#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A UEFA" group-title="SERIE A" , SPORT TV 3 POR
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3064015582
 #EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A UEFA" group-title="SERIE A" , SPORT TV 3 POR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2527/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A" , SPORT TV 4 POR
