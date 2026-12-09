@@ -278,17 +278,19 @@ http://79.127.207.193:80/Eurosport1HD/playlist.m3u8
 http://cdntv.online/low/9mlxywika2/1021.m3u8
 #EXTINF:-1 tvg-id="" group-title="SERIE A",Setenta Sport 2 🇷🇺
 http://cdntv.online/low/9mlxywika2/1022.m3u8
-#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Sports",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="Sports",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport4SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="Sports",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport5SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="Sports",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport6SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="Sports",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport7SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="Sports",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport8SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="Sports",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 1 HD
+https://cdnbarinas.tvzamora.com/espn/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 2 Latin
+https://cdnbarinas.tvzamora.com/espn2/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 3 HD
+https://cdnbarinas.tvzamora.com/espn3/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 4 HD
+https://cdnbarinas.tvzamora.com/espn4/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 5
+https://cdnbarinas.tvzamora.com/espn5/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 6
+https://cdnbarinas.tvzamora.com/espn6/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 7
+https://cdnbarinas.tvzamora.com/espn7/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN Premium
+http://186.33.40.97:8789/play/22
