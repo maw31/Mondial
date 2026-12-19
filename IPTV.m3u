@@ -248,6 +248,12 @@ http://79.127.207.193:80/Eurosport1HD/playlist.m3u8
 http://cdntv.online/low/9mlxywika2/1021.m3u8
 #EXTINF:-1 tvg-id="" group-title="SERIE A",Setenta Sport 2 🇷🇺
 http://cdntv.online/low/9mlxywika2/1022.m3u8
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/ESPN-Brasil-2-logo.png", ESPN 2
+http://stream.bottledesk.net/6501/index.m3u8
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/ESPN-Brasil-2-logo.png", ESPN 2 (alt)
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 1 HD
 https://cdnbarinas.tvzamora.com/espn/index.m3u8
 #EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 2 Latin
