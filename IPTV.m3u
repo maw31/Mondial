@@ -51,6 +51,8 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19128/index.m3u8
 #EXTINF:-1 group-title="SERIE A" tvg-chno="201" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/develop/logos/skysport.webp" group-title="Sport",Sky Sport Uno
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19137/index.m3u8
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio
+http://66.163.116.47:80/stream/143/index.m3u8
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/SkySportCalcio-logo.png",Sky Sport Calcio
 http://tpjgkqnu.vexiumis.top/iptv/ZFMBTT94BTSVQMFVDASEV6XS/19113/index.m3u8
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/daznppv.png" group-title="SERIE A",SKY DAZN 1 UHD
